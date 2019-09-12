@@ -6,6 +6,7 @@
 * Implement `IEquatable<T>`, and implement the `==` and `!=` operators
 * Implement `IComparable<T>` if the value has a natural ordering
 * Most properties should be representable as the application of a function to the underlying value. Or in C# terms: "get-only properties".
+    * For example, a banking institution's canonical identifier is part of it's routing number, so this property is defined as: `public string AbaInstitutionIdentifier => RoutingCode.Substring(4, 7);`
 
 ## Struct size
 
