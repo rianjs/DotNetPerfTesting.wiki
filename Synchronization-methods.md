@@ -1,6 +1,6 @@
 Tests:
 * https://github.com/rianjs/DotNetPerfTesting/blob/master/PerfTesting/PerfTesting/Synchronization/SynchronizationTests.cs
-* DictionaryValueExists is what a lookup costs without synchronization protection.
+* DictionaryValueExists is what a lookup costs without synchronization protection. Overhead costs costs should subtract this baseline value.
 
 
 ``` ini
