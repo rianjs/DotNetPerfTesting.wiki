@@ -22,15 +22,15 @@ Intel Core i7-8850H CPU 2.60GHz (Coffee Lake), 1 CPU, 12 logical and 6 physical 
 * https://github.com/rianjs/DotNetPerfTesting/blob/master/PerfTesting/Scratch/Program.cs
 
 ### Single run
-Uncompiled results
-Biggest: 388,856
-Smallest: 378,656
-Mean: 2,048
+**Uncompiled results**
+* Biggest: 388,856
+* Smallest: 378,656
+* Mean: 2,048
 
-Compiled results
-Biggest: 580,040
-Smallest: 376,296
-Mean: 15,892
+**Compiled results**
+* Biggest: 580,040
+* Smallest: 376,296
+* Mean: 15,892
 
 ### Dictionary of regexes across multiple runs
 **Uncompiled results**
