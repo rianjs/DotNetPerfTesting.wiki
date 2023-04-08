@@ -10,8 +10,9 @@ Intel Core i7-8850H CPU 2.60GHz (Coffee Lake), 1 CPU, 12 logical and 6 physical 
 
 
 ```
-|          Method |     Mean |    Error |   StdDev |
-|---------------- |---------:|---------:|---------:|
-|    ListContains | 13.45 ns | 0.083 ns | 0.074 ns |
-|   ArrayContains | 13.47 ns | 0.293 ns | 0.301 ns |
-| HashSetContains | 10.72 ns | 0.176 ns | 0.156 ns |
+|           Method |     Mean |    Error |   StdDev |
+|----------------- |---------:|---------:|---------:|
+|     ListContains | 13.94 ns | 0.179 ns | 0.167 ns |
+|    ArrayContains | 13.30 ns | 0.218 ns | 0.204 ns |
+|  HashSetContains | 10.20 ns | 0.248 ns | 0.459 ns |
+| ListBinarySearch | 12.48 ns | 0.051 ns | 0.045 ns |
