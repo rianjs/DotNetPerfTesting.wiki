@@ -1,5 +1,7 @@
 * https://github.com/rianjs/DotNetPerfTesting/blob/master/PerfTesting/PerfTesting/Strings/RegexTests.cs
 
+## .NET 7 on Intel 64
+
 ```
 BenchmarkDotNet=v0.13.5, OS=macOS Ventura 13.2.1 (22D68) [Darwin 22.3.0]
 Intel Core i7-8850H CPU 2.60GHz (Coffee Lake), 1 CPU, 12 logical and 6 physical cores
@@ -62,3 +64,26 @@ Intel Core i7-8850H CPU 2.60GHz (Coffee Lake), 1 CPU, 12 logical and 6 physical 
 * Biggest: 664,000
 * Smallest: 426,064
 * Mean: 168,299
+
+## .NET 8 on M3 Mac
+
+```
+
+BenchmarkDotNet v0.13.12, macOS Sonoma 14.4 (23E214) [Darwin 23.4.0]
+Apple M3, 1 CPU, 8 logical and 8 physical cores
+.NET SDK 8.0.100
+  [Host]   : .NET 8.0.0 (8.0.23.53103), Arm64 RyuJIT AdvSIMD
+  ShortRun : .NET 8.0.0 (8.0.23.53103), Arm64 RyuJIT AdvSIMD
+
+Job=ShortRun  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+
+```
+| Method                        | Mean        | Error     | StdDev   | Gen0   | Gen1   | Allocated |
+|------------------------------ |------------:|----------:|---------:|-------:|-------:|----------:|
+| GetCompiled                   | 1,643.12 ns | 78.556 ns | 4.306 ns | 0.6905 | 0.0076 |    5776 B |
+| GetUncompiled                 |   221.93 ns |  3.631 ns | 0.199 ns | 0.1414 | 0.0002 |    1184 B |
+| StaticRegexIsMatch            |    69.29 ns |  4.393 ns | 0.241 ns |      - |      - |         - |
+| CachedPrecompiledRegexIsMatch |    39.57 ns |  0.129 ns | 0.007 ns |      - |      - |         - |
+| CachedUncompiledRegexIsMatch  |    64.14 ns |  3.371 ns | 0.185 ns |      - |      - |         - |
+| InlineInstantiation           |   605.07 ns | 36.594 ns | 2.006 ns | 0.4702 | 0.0019 |    3936 B |
