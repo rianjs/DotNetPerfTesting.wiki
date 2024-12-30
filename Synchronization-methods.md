@@ -24,7 +24,7 @@ Intel Core i7-8850H CPU 2.60GHz (Coffee Lake), 1 CPU, 12 logical and 6 physical 
 
 ```
 
-BenchmarkDotNet v0.13.12, macOS Sonoma 14.4 (23E214) [Darwin 23.4.0]
+BenchmarkDotNet v0.13.12, macOS 15.1.1 (24B91) [Darwin 24.1.0]
 Apple M3, 1 CPU, 8 logical and 8 physical cores
 .NET SDK 8.0.100
   [Host]   : .NET 8.0.0 (8.0.23.53103), Arm64 RyuJIT AdvSIMD
@@ -34,8 +34,9 @@ Job=ShortRun  IterationCount=3  LaunchCount=1
 WarmupCount=3  
 
 ```
-| Method                    | Mean      | Error     | StdDev    | Allocated |
-|-------------------------- |----------:|----------:|----------:|----------:|
-| SemaphoreSlimValueExists  | 19.059 ns | 1.7578 ns | 0.0964 ns |         - |
-| LockDictionaryValueExists |  8.662 ns | 0.0340 ns | 0.0019 ns |         - |
-| DictionaryValueExists     |  4.965 ns | 0.1640 ns | 0.0090 ns |         - |
+| Method                      | Mean      | Error     | StdDev    | Allocated |
+|---------------------------- |----------:|----------:|----------:|----------:|
+| SemaphoreSlimValueExists    | 18.787 ns | 0.5596 ns | 0.0307 ns |         - |
+| LockDictionaryValueExists   |  8.684 ns | 0.0376 ns | 0.0021 ns |         - |
+| DictionaryValueExists       |  4.980 ns | 0.3531 ns | 0.0194 ns |         - |
+| FrozenDictionaryValueExists |  1.755 ns | 0.0035 ns | 0.0002 ns |         - |
