@@ -14,6 +14,8 @@ public int WhereFirstLarge()
 
 And then repeating with `Single()`, `SingleOrDefault()`, and repeating again with a smaller array of numbers.
 
+## .NET 8 on M3 MacBook Pro
+
 
 | Method                  | Mean      | Error      | StdDev    | Gen0   | Allocated | Speedup % |
 |------------------------|-----------|------------|-----------|---------|-----------|-----------|
